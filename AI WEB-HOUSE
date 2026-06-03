@@ -1,0 +1,7 @@
+echo "# AIW2.0STACK" >> README.md
+git init
+git add README.md
+git commit -m "first commit"
+git branch -M main
+git remote add origin https://github.com/connorhugh47/AIW2.0STACK.git
+git push -u origin main
